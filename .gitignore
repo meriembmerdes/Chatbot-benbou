@@ -1,0 +1,15 @@
+flutter_app/build/
+flutter_app/.dart_tool/
+flutter_app/.idea/
+flutter_app/.flutter-plugins
+flutter_app/.flutter-plugins-dependencies
+chatbot-backend/target/
+.idea/
+.vscode/
+.env
+.env.*
+!.env.example
+**/application-local.properties
+*.log
+chatbot-backend/effective-pom*
+chatbot-backend/maven-debug.txt

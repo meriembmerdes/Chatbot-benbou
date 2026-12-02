@@ -196,3 +196,14 @@ Les endpoints protégés nécessitent un token Firebase dans l'en-tête Authoriz
 ## 11. Conclusion
 
 Ce projet met en pratique le développement mobile avec Flutter, la création d'un backend avec Spring Boot, l'intégration d'une intelligence artificielle et la communication entre applications à travers les architectures REST et SOAP.
+
+
+<img width="282" height="631" alt="Capture d&#39;écran 2026-12-01 004453" src="https://github.com/user-attachments/assets/1639ee74-72e1-43e9-a5ef-7feedee2a3bb" />
+
+<img width="275" height="613" alt="Capture d&#39;écran 2026-12-01 004513" src="https://github.com/user-attachments/assets/747086e7-a7fc-4cda-8b63-823767d51c64" />
+
+<img width="280" height="627" alt="Capture d&#39;écran 2026-12-02 210450" src="https://github.com/user-attachments/assets/5991103d-1f87-4441-89cb-00a0e096cf0a" />
+
+<img width="278" height="617" alt="Capture d&#39;écran 2026-12-02 210503" src="https://github.com/user-attachments/assets/f0bd7451-acf0-431f-bfc5-35d36b0c3e79" />
+
+
